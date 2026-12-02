@@ -35,6 +35,7 @@
       k = "kubectl";
       a = "argocd";
       awssso = "aws sso login --sso-session symphonyda";
+      auth0-session = "npx @auth0/auth0-mcp-server session";
       gitlabsso = "_open_gitlab_sso";
       awswhoami = "aws sts get-caller-identity";
       md = "markitdown";
