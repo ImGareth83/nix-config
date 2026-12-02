@@ -46,6 +46,8 @@
       ls = "ls --color=auto --group-directories-first";
       ll = "ls --color=auto --group-directories-first -golah";
       "~" = "cd ~";
+      downloads = "cd /Users/gareth/Downloads";
+      temporary = "cd /Users/gareth/Downloads/temporary";
       workspace = "cd /Users/gareth/workspace";
       phillip = "cd /Users/gareth/workspace/phillip";
       learn = "cd /Users/gareth/workspace/learn";
