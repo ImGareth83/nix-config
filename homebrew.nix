@@ -75,6 +75,7 @@ in {
       "openssl"
       "python"
       "mas"
+      "mole"
       "bitwarden-cli"
       "glab"
       "poppler"
