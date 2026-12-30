@@ -28,6 +28,10 @@
       if [ -f "$HOME/nix/secrets/atlassian/token" ]; then
         export ATLASSIAN_TOKEN="$(tr -d '\r\n' < "$HOME/nix/secrets/atlassian/token")"
       fi
+      if [ -f "$HOME/nix/secrets/sumsub/token" ] && [ -f "$HOME/nix/secrets/sumsub/secret-key" ]; then
+        export SUMSUB_APP_TOKEN="$(tr -d '\r\n' < "$HOME/nix/secrets/sumsub/token")"
+        export SUMSUB_SECRET_KEY="$(tr -d '\r\n' < "$HOME/nix/secrets/sumsub/secret-key")"
+      fi
       export JIRA_URL="symphonyda.atlassian.net"
       export JIRA_EMAIL="gareth.fong@symphonyda.io"
     '';
